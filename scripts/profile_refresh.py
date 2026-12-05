@@ -187,6 +187,7 @@ def build_snapshot(login, featured, token=""):
         events_raw = []
         events_status = "unavailable"
 
+    owned_public = {item["full_name"].casefold() for item in repos if item.get("full_name")}
     events = [
         {
             "date": item.get("created_at"),
@@ -195,7 +196,7 @@ def build_snapshot(login, featured, token=""):
             "url": "https://github.com/" + (item.get("repo") or {}).get("name", ""),
         }
         for item in events_raw
-        if (item.get("repo") or {}).get("name", "").startswith(login + "/")
+        if (item.get("repo") or {}).get("name", "").casefold() in owned_public
     ]
 
     events.sort(key=lambda item: item.get("date") or "", reverse=True)
@@ -210,6 +211,7 @@ def build_snapshot(login, featured, token=""):
         selected.append(
             {
                 "name": item["name"],
+                "label": record.get("label") or item["name"],
                 "area": record.get("area", "Research"),
                 "description": record.get("description", ""),
                 "url": item["html_url"],

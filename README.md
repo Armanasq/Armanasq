@@ -1,43 +1,50 @@
-<p align="center"><img src="./assets/visuals/atlas-hero.svg" width="100%" alt="Research engineering profile banner"></p>
+# Robotics, state estimation & AI engineering
 
-<p align="center"><strong>Intelligence, grounded in systems.</strong></p>
-<p align="center">Agentic reasoning · Robotic perception · Physics-informed learning · Evidence-grounded AI</p>
+Research and engineering at the intersection of inertial navigation, sensor fusion, robotic perception and autonomous systems. My public work spans numerical libraries, ROS 2 simulation, estimator diagnostics and empirical evaluations of navigation methods. The focus is explicit coordinate conventions, reproducible experiments and evidence-backed claims.
 
-<p align="center"><a href="#research-constellation">Research constellation</a> · <a href="#contribution-streak">Contribution streak</a> · <a href="#scientific-signal">Scientific signal</a> · <a href="#research-chronicle">Chronicle</a> · <a href="#selected-systems">Selected systems</a></p>
+[Research website](https://armanasq.github.io/) · [Selected research](#research-and-engineering) · [Publications](#publications-and-research-material)
 
-## Research constellation
+## Research and engineering
 
-An original research atlas of publicly verifiable projects. Each node links to its repository; connections represent curated research domains rather than inferred scientific citations.
+<!-- featured:start -->
+<table><tr><th>Project</th><th>Research area</th><th>Implementation or evidence</th></tr>
+<tr><td><a href="https://github.com/Armanasq/qnav">qnav</a></td><td>Navigation library</td><td>Convention-safe NumPy attitude, coordinate frames and sensor-fusion mathematics; typed transforms and invariant tests.</td></tr>
+<tr><td><a href="https://github.com/Armanasq/go2-nav-sim">Go2 navigation simulation</a></td><td>ROS 2 autonomy</td><td>Gazebo quadruped navigation, sensor-based estimation, Nav2 and documented simulation runs.</td></tr>
+<tr><td><a href="https://github.com/Armanasq/robot-state-estimation-studies">Robot state-estimation studies</a></td><td>Odometry and SLAM</td><td>Controlled evaluations of recent methods with explicit ground-truth provenance, ablations and failures.</td></tr>
+<tr><td><a href="https://github.com/Armanasq/vio-health-monitor-ros2">VIO health monitoring</a></td><td>Estimator diagnostics</td><td>ROS 2 fault injection and pre-registered OpenVINS evaluations on EuRoC, including negative results.</td></tr>
+<tr><td><a href="https://github.com/Armanasq/oxford-spires-cc01-ground-truth">Oxford Spires trajectory recovery</a></td><td>Benchmark integrity</td><td>Independent rigid-frame correction for the withdrawn Christ Church 01 trajectory, tested against a control sequence.</td></tr>
+<tr><td><a href="https://github.com/Armanasq/lidar-ground-truth-audit">LiDAR ground-truth audit</a></td><td>Evaluation methodology</td><td>Map-registration precision and metric-resolution limits using held-out scan points and split-scan registration.</td></tr>
+<tr><td><a href="https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU">6DoF inertial attitude estimation</a></td><td>Published research</td><td>Research implementation accompanying the 2023 Measurement paper on generalizable end-to-end attitude estimation.</td></tr>
+<tr><td><a href="https://github.com/Armanasq/drs-vpt-self-assessment">DRS-VPT self-assessment</a></td><td>Uncertainty evaluation</td><td>Archived pre-registered study of camera-to-LiDAR localisation confidence and covariance calibration on KITTI raw.</td></tr>
+</table>
+<!-- featured:end -->
 
-<a href="./docs/RESEARCH_ATLAS.md"><img src="./assets/visuals/research-constellation.svg" width="100%" alt="Research constellation of eight public projects, with research domains, GitHub stars and clickable repository nodes"></a>
+The projects above are ordered by research relevance, not stars or recent commit activity. Each links to its current public repository.
 
-## Contribution streak
+## Publications and research material
 
-<p align="center"><img src="./assets/visuals/streak.svg" width="100%" alt="GitHub contribution cadence: current streak, longest streak, active days, and recent contribution activity"></p>
+- **Inertial attitude estimation:** [Measurement, 2023](https://doi.org/10.1016/j.measurement.2023.113105) · [Research implementation](https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU) · [Software DOI](https://doi.org/10.5281/zenodo.7850047).
+- **Autonomous navigation:** [Literature review and companion material](https://github.com/Armanasq/Recent-Advancements-in-Deep-Learning-Applications-and-Methods-for-Autonomous-Navigation).
+- **Physics-informed attitude estimation:** [TE-PINN preprint companion](https://github.com/Armanasq/TE-PINN-Transformer-Enhanced-Physics-Informed-Neural-Network-Quaternion-Orientation-Estimation). The repository is a research note, not a released software package.
+- **Scene-graph reliability:** [Preregistered object-level self-assessment study](https://github.com/Armanasq/scene-graph-self-assessment).
 
+## Teaching and competition work
 
-## Scientific signal
+[KITTI dataset tutorial](https://github.com/Armanasq/kitti-dataset-tutorial) · [OxML Health and Medicine competition](https://github.com/Armanasq/The-Health-and-Medicine-OxML-competition-track).
 
-<img src="./assets/visuals/scientific-signal.svg" width="100%" alt="Illustrative paired scientific trajectories; not experimental data">
+## Research practice
 
+- Separate measured results from simulator demonstrations and proposed capabilities.
+- Specify reference frames, sensor inputs, data splits, upstream revisions and ground-truth provenance.
+- Preserve preregistrations, negative results, methodological deviations and limitations alongside the implementation.
 
-## Selected systems
+<details>
+<summary>Public repository activity and provenance</summary>
 
-| Project | Area | Public stars |
-|:--|:--|--:|
-| [TE-PINN](https://github.com/Armanasq/TE-PINN-Transformer-Enhanced-Physics-Informed-Neural-Network-Quaternion-Orientation-Estimation) | Physics-informed learning | 10 |
-| [6DoF attitude](https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU) | Inertial state estimation | 65 |
-| [OpenSLAM](https://github.com/Armanasq/OpenSLAM) | Robotics and mapping | 4 |
-| [PhD tracker](https://github.com/Armanasq/phd_tracker) | Research operations | 0 |
-| [Deep-VO](https://github.com/Armanasq/Deep-VO) | Visual odometry | 1 |
-| [3D Attention U-Net](https://github.com/Armanasq/3D-Attention-U-Net-for-Multiple-Sclerosis-Lesion-Segmentation) | Medical imaging | 0 |
-| [Navigation review](https://github.com/Armanasq/Recent-Advancements-in-Deep-Learning-Applications-and-Methods-for-Autonomous-Navigation) | Navigation research | 3 |
-| [OxML Health](https://github.com/Armanasq/The-Health-and-Medicine-OxML-competition-track) | Medical AI | 5 |
-<summary><b>Public GitHub contribution landscape</b></summary>
+<!-- activity:start -->
+No recent owned public repository events are available in this snapshot.
+<!-- activity:end -->
 
-<img src="./assets/visuals/atlas-contributions.svg" width="100%" alt="Contribution intensity levels derived from GitHub's public calendar">
+This activity sample is not a measure of research quality or a complete contribution history. [Snapshot methodology](docs/RESEARCH_ATLAS.md) · [Public API snapshot](data/public-snapshot.json) · [Refresh workflow](.github/workflows/profile.yml).
 
-
----
-
-<sub>[Atlas methodology](./docs/RESEARCH_ATLAS.md) · [GitHub API snapshot](./data/public-snapshot.json) · [Automated refresh](./.github/workflows/profile.yml) · [Source integrations](./docs/UPSTREAM_INTEGRATIONS.md)</sub>
+</details>

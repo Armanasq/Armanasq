@@ -11,6 +11,10 @@ The public GitHub profile README is the product. It is rendered by GitHub, not b
 5. The Lowlighter Metrics GitHub Action refreshes the four `assets/metrics/*.svg` panels with additional GitHub telemetry. When an integration is unavailable, source-backed local fallback SVGs provide public statistics rather than invented plugin output.
 6. GitHub renders the updated README from the default branch.
 
+## Editorial portfolio and ownership boundary
+
+The primary README presents research and engineering projects in the order declared in `config/featured.json`. A curated label, area and evidence description travel with each verified public repository in the snapshot. Stars are not a ranking criterion. The refresh script excludes events for repositories no longer owned publicly by the account, even when GitHub's historical event payload retains the old owner name. The README renderer requires exactly one correctly ordered pair of markers per generated section, verifies exact repository URLs, escapes external text, and reports unavailable activity explicitly. `tests/test_portfolio_render.py` checks the actual README template, ordering, idempotence and rejection of invalid links. Previous visual assets remain available as supplemental material, not proof of engineering quality.
+
 ## What this profile measures
 
 - The number of public repositories and non-fork repositories owned by the account.
@@ -32,7 +36,7 @@ The public GitHub profile README is the product. It is rendered by GitHub, not b
 
 - A profile repository cannot render arbitrary JavaScript, interactive apps, or custom HTML/CSS layouts. SVGs and regular Markdown links are supported.
 - Public GitHub event history is not a complete ledger. The recent-event panel does not imply otherwise.
-- Private APEX-G and clinical-agent repositories are not queried, linked as public projects, or included in counts.
+- Private repositories are not queried, linked as public projects, or included in counts.
 - Inferred achievement badges, fabricated awards, paper acceptance, total private contributions, and imagined project milestones are not displayed.
 - GitHub usernames are validated before constructing API paths. Dynamic strings are escaped before rendering SVG.
 - The generator uses Python standard library only; no API keys are written to the repository.

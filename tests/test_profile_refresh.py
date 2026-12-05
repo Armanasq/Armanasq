@@ -34,14 +34,18 @@ class ProfileRefreshTests(unittest.TestCase):
              'fork': False, 'language': 'Python', 'stargazers_count': 99},
         ]
         events = [{'type': 'PushEvent', 'created_at': '2026-10-11T10:00:00Z',
-                   'repo': {'name': 'Armanasq/Open'}, 'payload': {}}]
+                   'repo': {'name': 'Armanasq/Open'}, 'payload': {}},
+                  {'type': 'PushEvent', 'created_at': '2026-10-12T10:00:00Z',
+                   'repo': {'name': 'Armanasq/Transferred'}, 'payload': {}}]
         tree = {'truncated': False, 'tree': [{'path': 'README.md', 'type': 'blob'}]}
         with patch.object(p, 'fetch_json', side_effect=[user, repos, events, tree]):
-            snap = p.build_snapshot('Armanasq', [{'name': 'Open', 'area': 'Research'}])
+            snap = p.build_snapshot('Armanasq', [{'name': 'Open', 'area': 'Research', 'label': 'Open project'}])
         self.assertEqual(snap['statistics']['original_public_repositories'], 1)
         self.assertEqual(snap['statistics']['stars_on_original_public_repositories'], 7)
         self.assertNotIn('Secret', json.dumps(snap))
         self.assertEqual(len(snap['events']), 1)
+        self.assertEqual(snap['featured'][0]['label'], 'Open project')
+        self.assertNotIn('Transferred', json.dumps(snap))
 
     def test_public_file_markers_are_not_quality_scores(self):
         tree = {"truncated": False, "tree": [
