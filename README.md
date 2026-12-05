@@ -42,7 +42,13 @@ The projects above are ordered by research relevance, not stars or recent commit
 <summary>Public repository activity and provenance</summary>
 
 <!-- activity:start -->
-No recent owned public repository events are available in this snapshot.
+<table><tr><th>Date (UTC)</th><th>Public activity</th><th>Repository</th></tr>
+<tr><td>2026-12-05</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
+<tr><td>2026-12-05</td><td>Reviewed pull request</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
+<tr><td>2026-12-05</td><td>Pull request: opened</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
+<tr><td>2026-12-03</td><td>Created branch or tag</td><td><a href="https://github.com/Armanasq/go2-nav-sim">go2-nav-sim</a></td></tr>
+<tr><td>2026-12-03</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/C-Bot">C-Bot</a></td></tr>
+</table>
 <!-- activity:end -->
 
 This activity sample is not a measure of research quality or a complete contribution history. [Snapshot methodology](docs/RESEARCH_ATLAS.md) · [Public API snapshot](data/public-snapshot.json) · [Refresh workflow](.github/workflows/profile.yml).
