@@ -1,10 +1,132 @@
-# Robotics, state estimation & AI engineering
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img width="100%" src="./assets/hero-dark.svg" alt="Arman Asgharpoor Golroudbari — Robotics, state estimation and AI engineering">
+  </picture>
+</p>
 
-Research and engineering at the intersection of inertial navigation, sensor fusion, robotic perception and autonomous systems. My public work spans numerical libraries, ROS 2 simulation, estimator diagnostics and empirical evaluations of navigation methods. The focus is explicit coordinate conventions, reproducible experiments and evidence-backed claims.
+<p align="center">
+  <a href="https://armanasq.github.io/">Website</a> &nbsp;·&nbsp;
+  <a href="#research-in-motion">Research</a> &nbsp;·&nbsp;
+  <a href="#research-constellation">Project atlas</a> &nbsp;·&nbsp;
+  <a href="#publications">Publications</a> &nbsp;·&nbsp;
+  <a href="#open-source-activity">Activity</a>
+</p>
 
-[Research website](https://armanasq.github.io/) · [Selected research](#research-and-engineering) · [Publications](#publications-and-research-material)
+I work on robotic navigation, inertial sensing and the reliability of learned state estimators. My research combines rotation geometry, sensor fusion and experimental evaluation; my engineering work includes ROS 2 systems and applied AI infrastructure.
 
-## Research and engineering
+## Research in motion
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Armanasq/go2-nav-sim"><img width="100%" src="https://raw.githubusercontent.com/Armanasq/go2-nav-sim/dc638e380831cd54b92f2a7804415d397dceb9c5/media/preview.gif" alt="Recorded Go2 simulation showing the robot navigating in Gazebo"></a>
+
+<b><a href="https://github.com/Armanasq/go2-nav-sim">Autonomous quadruped navigation</a></b>
+
+ROS 2, Gazebo and Nav2. LiDAR–IMU odometry and a known-map navigation pipeline evaluated in simulation.
+
+<a href="https://armanasq.github.io/go2-nav-sim/">Experiments and tutorial</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Armanasq/oxford-spires-cc01-ground-truth"><img width="100%" src="https://raw.githubusercontent.com/Armanasq/oxford-spires-cc01-ground-truth/03234e44a7c9bf204430deb54efa5aa73e667525/figs/fig1_before_after.png" alt="Oxford Spires scan-to-map comparison before and after the frame correction"></a>
+
+<b><a href="https://github.com/Armanasq/oxford-spires-cc01-ground-truth">Recovering a reference trajectory</a></b>
+
+Oxford Spires, Christ Church 01. A rigid-frame correction brings a withdrawn trajectory back into alignment with the public TLS map.
+
+<a href="https://github.com/ori-drs/oxford_spires_dataset/issues/55">Dataset issue</a> · <a href="https://github.com/Armanasq/oxford-spires-cc01-ground-truth">Verification</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Armanasq/robot-state-estimation-studies/tree/main/tartanground/07_sg_odom"><img width="100%" src="https://raw.githubusercontent.com/Armanasq/robot-state-estimation-studies/94a77fb36c879aeea5699ab2d16ca0808edc0bf8/tartanground/07_sg_odom/deliverables/v2/figures/fig_v2_2_quantitative.png" alt="Recorded TartanGround experiment comparing contact-gated and ungated odometry"></a>
+
+<b><a href="https://github.com/Armanasq/robot-state-estimation-studies/tree/main/tartanground/07_sg_odom">Contact-gated legged odometry</a></b>
+
+TartanGround ANYmal: compare a ground-reaction-force stability gate with ungated proprioceptive odometry. One simulated trajectory.
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Armanasq/vio-health-monitor-ros2"><img width="100%" src="https://raw.githubusercontent.com/Armanasq/vio-health-monitor-ros2/cbc1c27e6dd169dc2c23cda37ad9e3580f9172bf/figs/auroc_test.png" alt="Held-out EuRoC visual-inertial estimator failure-detection results"></a>
+
+<b><a href="https://github.com/Armanasq/vio-health-monitor-ros2">When state estimators fail</a></b>
+
+EuRoC and OpenVINS. Compare covariance, feature count, inertial tilt and spectral diagnostics under camera faults.
+
+</td>
+</tr>
+</table>
+
+<sub>Figures and motion preview are from the linked repositories, pinned to their source revisions. Experimental conditions and limitations are documented with each study.</sub>
+
+## Research constellation
+
+<a href="#selected-repositories"><img width="100%" src="./assets/live/constellation.svg" alt="Eight current public research projects arranged by research domain"></a>
+
+**Geometry and estimation** &nbsp; [qnav](https://github.com/Armanasq/qnav) · [6DoF IMU](https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU) · [TG-DCM research fork](https://github.com/Armanasq/TG-DCM-PINN-c1)
+
+**Robotic systems** &nbsp; [Go2 navigation](https://github.com/Armanasq/go2-nav-sim) · [Odometry and SLAM studies](https://github.com/Armanasq/robot-state-estimation-studies)
+
+**Reliability and evaluation** &nbsp; [VIO health](https://github.com/Armanasq/vio-health-monitor-ros2) · [LiDAR reference audit](https://github.com/Armanasq/lidar-ground-truth-audit) · [Scene-graph reliability](https://github.com/Armanasq/scene-graph-self-assessment) · [DRS-VPT](https://github.com/Armanasq/drs-vpt-self-assessment)
+
+<sub>Connections in the atlas represent research domains, not citation or dependency relationships. Refreshed from public repository metadata.</sub>
+
+## Publications
+
+**2023 — Measurement**
+
+[Generalizable end-to-end deep learning frameworks for real-time attitude estimation using 6DoF inertial measurement units](https://doi.org/10.1016/j.measurement.2023.113105)
+
+[Implementation](https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU) · [Archived software](https://doi.org/10.5281/zenodo.7850047)
+
+**2024 — TE-PINN preprint**
+
+[Quaternion orientation estimation with transformer-enhanced physics-informed neural networks](https://arxiv.org/abs/2409.16214)
+
+[Preprint companion](https://github.com/Armanasq/TE-PINN-Transformer-Enhanced-Physics-Informed-Neural-Network-Quaternion-Orientation-Estimation)
+
+**2023 — Autonomous navigation review**
+
+[Recent advancements in deep learning applications and methods for autonomous navigation](https://arxiv.org/abs/2302.11089) · [Literature collection](https://github.com/Armanasq/Recent-Advancements-in-Deep-Learning-Applications-and-Methods-for-Autonomous-Navigation)
+
+[Full publication list](https://armanasq.github.io/publication/)
+
+## Open-source activity
+
+<img width="100%" src="./assets/live/overview.svg" alt="Public repository, original project, star and follower totals from the GitHub API">
+
+<img width="100%" src="./assets/visuals/streak.svg" alt="Current and longest contribution streak and active days from the dated GitHub contribution calendar">
+
+<details>
+<summary>Explore the contribution calendar and recent repository activity</summary>
+
+<img width="100%" src="./assets/visuals/contributions-3d.svg" alt="Isometric view of observed daily GitHub contributions">
+
+<!-- activity:start -->
+<table><tr><th>Date (UTC)</th><th>Public activity</th><th>Repository</th></tr>
+<tr><td>2026-12-05</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
+<tr><td>2026-12-05</td><td>Reviewed pull request</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
+<tr><td>2026-12-05</td><td>Pull request: opened</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
+<tr><td>2026-12-03</td><td>Created branch or tag</td><td><a href="https://github.com/Armanasq/go2-nav-sim">go2-nav-sim</a></td></tr>
+<tr><td>2026-12-03</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/C-Bot">C-Bot</a></td></tr>
+</table>
+<!-- activity:end -->
+
+<sub>Activity and stars describe public GitHub metadata, not research quality or a complete record of work.</sub>
+</details>
+
+## Selected repositories
+
+<details>
+<summary>Research software and experimental records</summary>
 
 <!-- featured:start -->
 <table><tr><th>Project</th><th>Research area</th><th>Implementation or evidence</th></tr>
@@ -19,38 +141,10 @@ Research and engineering at the intersection of inertial navigation, sensor fusi
 </table>
 <!-- featured:end -->
 
-The projects above are ordered by research relevance, not stars or recent commit activity. Each links to its current public repository.
-
-## Publications and research material
-
-- **Inertial attitude estimation:** [Measurement, 2023](https://doi.org/10.1016/j.measurement.2023.113105) · [Research implementation](https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU) · [Software DOI](https://doi.org/10.5281/zenodo.7850047).
-- **Autonomous navigation:** [Literature review and companion material](https://github.com/Armanasq/Recent-Advancements-in-Deep-Learning-Applications-and-Methods-for-Autonomous-Navigation).
-- **Physics-informed attitude estimation:** [TE-PINN preprint companion](https://github.com/Armanasq/TE-PINN-Transformer-Enhanced-Physics-Informed-Neural-Network-Quaternion-Orientation-Estimation). The repository is a research note, not a released software package.
-- **Scene-graph reliability:** [Preregistered object-level self-assessment study](https://github.com/Armanasq/scene-graph-self-assessment).
-
-## Teaching and competition work
-
-[KITTI dataset tutorial](https://github.com/Armanasq/kitti-dataset-tutorial) · [OxML Health and Medicine competition](https://github.com/Armanasq/The-Health-and-Medicine-OxML-competition-track).
-
-## Research practice
-
-- Separate measured results from simulator demonstrations and proposed capabilities.
-- Specify reference frames, sensor inputs, data splits, upstream revisions and ground-truth provenance.
-- Preserve preregistrations, negative results, methodological deviations and limitations alongside the implementation.
-
-<details>
-<summary>Public repository activity and provenance</summary>
-
-<!-- activity:start -->
-<table><tr><th>Date (UTC)</th><th>Public activity</th><th>Repository</th></tr>
-<tr><td>2026-12-05</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
-<tr><td>2026-12-05</td><td>Reviewed pull request</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
-<tr><td>2026-12-05</td><td>Pull request: opened</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
-<tr><td>2026-12-03</td><td>Created branch or tag</td><td><a href="https://github.com/Armanasq/go2-nav-sim">go2-nav-sim</a></td></tr>
-<tr><td>2026-12-03</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/C-Bot">C-Bot</a></td></tr>
-</table>
-<!-- activity:end -->
-
-This activity sample is not a measure of research quality or a complete contribution history. [Snapshot methodology](docs/RESEARCH_ATLAS.md) · [Public API snapshot](data/public-snapshot.json) · [Refresh workflow](.github/workflows/profile.yml).
-
 </details>
+
+[Teaching: KITTI dataset tutorial](https://github.com/Armanasq/kitti-dataset-tutorial) · [OxML 2023 competition](https://github.com/Armanasq/The-Health-and-Medicine-OxML-competition-track)
+
+---
+
+<sub>[Research atlas methodology](./docs/RESEARCH_ATLAS.md) · [Public snapshot](./data/public-snapshot.json) · [Automated refresh](./.github/workflows/profile.yml)</sub>
