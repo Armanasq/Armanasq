@@ -1,52 +1,52 @@
 {
   "events": [
     {
-      "action": "Pull request: merged",
-      "date": "2026-12-05T15:37:42Z",
-      "repository": "Armanasq/Armanasq",
-      "url": "https://github.com/Armanasq/Armanasq"
+      "action": "Pushed code",
+      "date": "2026-12-05T19:02:38Z",
+      "repository": "Armanasq/qnav",
+      "url": "https://github.com/Armanasq/qnav"
     },
     {
-      "action": "Reviewed pull request",
-      "date": "2026-12-05T15:37:26Z",
-      "repository": "Armanasq/Armanasq",
-      "url": "https://github.com/Armanasq/Armanasq"
+      "action": "Pushed code",
+      "date": "2026-12-05T18:39:07Z",
+      "repository": "Armanasq/Armanasq.github.io",
+      "url": "https://github.com/Armanasq/Armanasq.github.io"
     },
     {
-      "action": "Pull request: opened",
-      "date": "2026-12-05T15:35:40Z",
-      "repository": "Armanasq/Armanasq",
-      "url": "https://github.com/Armanasq/Armanasq"
+      "action": "Delete",
+      "date": "2026-12-05T18:31:49Z",
+      "repository": "Armanasq/qnav",
+      "url": "https://github.com/Armanasq/qnav"
+    },
+    {
+      "action": "Delete",
+      "date": "2026-12-05T18:31:23Z",
+      "repository": "Armanasq/qnav",
+      "url": "https://github.com/Armanasq/qnav"
     },
     {
       "action": "Created branch or tag",
-      "date": "2026-12-03T20:17:35Z",
-      "repository": "Armanasq/go2-nav-sim",
-      "url": "https://github.com/Armanasq/go2-nav-sim"
+      "date": "2026-12-05T18:30:47Z",
+      "repository": "Armanasq/qnav",
+      "url": "https://github.com/Armanasq/qnav"
+    },
+    {
+      "action": "Delete",
+      "date": "2026-12-05T18:30:24Z",
+      "repository": "Armanasq/qnav",
+      "url": "https://github.com/Armanasq/qnav"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-03T14:47:47Z",
-      "repository": "Armanasq/C-Bot",
-      "url": "https://github.com/Armanasq/C-Bot"
+      "date": "2026-12-05T18:27:43Z",
+      "repository": "Armanasq/OpenSLAM",
+      "url": "https://github.com/Armanasq/OpenSLAM"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-03T09:11:02Z",
-      "repository": "Armanasq/C-Bot",
-      "url": "https://github.com/Armanasq/C-Bot"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-03T07:43:40Z",
-      "repository": "Armanasq/C-Bot",
-      "url": "https://github.com/Armanasq/C-Bot"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-03T07:33:12Z",
-      "repository": "Armanasq/C-Bot",
-      "url": "https://github.com/Armanasq/C-Bot"
+      "date": "2026-12-05T18:27:43Z",
+      "repository": "Armanasq/OpenSLAM",
+      "url": "https://github.com/Armanasq/OpenSLAM"
     }
   ],
   "events_status": "available",
@@ -56,7 +56,7 @@
       "description": "Convention-safe NumPy attitude, coordinate frames and sensor-fusion mathematics; typed transforms and invariant tests.",
       "file_signals": {
         "checks": {
-          "citation": false,
+          "citation": true,
           "license": true,
           "readme": true,
           "setup": true,
@@ -69,7 +69,7 @@
       "label": "qnav",
       "language": "TeX",
       "name": "qnav",
-      "pushed_at": "2026-07-11T06:27:28Z",
+      "pushed_at": "2026-12-05T19:02:37Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/qnav"
     },
@@ -78,7 +78,7 @@
       "description": "Gazebo quadruped navigation, sensor-based estimation, Nav2 and documented simulation runs.",
       "file_signals": {
         "checks": {
-          "citation": false,
+          "citation": true,
           "license": false,
           "readme": true,
           "setup": false,
@@ -91,7 +91,7 @@
       "label": "Go2 navigation simulation",
       "language": "Python",
       "name": "go2-nav-sim",
-      "pushed_at": "2026-12-03T20:44:30Z",
+      "pushed_at": "2026-12-05T18:08:25Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/go2-nav-sim"
     },
@@ -100,7 +100,7 @@
       "description": "Controlled evaluations of recent methods with explicit ground-truth provenance, ablations and failures.",
       "file_signals": {
         "checks": {
-          "citation": false,
+          "citation": true,
           "license": true,
           "readme": true,
           "setup": false,
@@ -113,7 +113,7 @@
       "label": "Robot state-estimation studies",
       "language": "Python",
       "name": "robot-state-estimation-studies",
-      "pushed_at": "2026-12-03T19:54:05Z",
+      "pushed_at": "2026-12-05T17:46:30Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/robot-state-estimation-studies"
     },
@@ -122,12 +122,12 @@
       "description": "ROS 2 fault injection and pre-registered OpenVINS evaluations on EuRoC, including negative results.",
       "file_signals": {
         "checks": {
-          "citation": false,
+          "citation": true,
           "license": true,
           "readme": true,
           "setup": true,
-          "tests": false,
-          "workflows": false
+          "tests": true,
+          "workflows": true
         },
         "source": "https://api.github.com/repos/Armanasq/vio-health-monitor-ros2/git/trees/main?recursive=1",
         "status": "complete"
@@ -135,7 +135,7 @@
       "label": "VIO health monitoring",
       "language": "Python",
       "name": "vio-health-monitor-ros2",
-      "pushed_at": "2026-12-03T19:52:56Z",
+      "pushed_at": "2026-12-05T17:46:33Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/vio-health-monitor-ros2"
     },
@@ -144,12 +144,12 @@
       "description": "Independent rigid-frame correction for the withdrawn Christ Church 01 trajectory, tested against a control sequence.",
       "file_signals": {
         "checks": {
-          "citation": false,
+          "citation": true,
           "license": true,
           "readme": true,
           "setup": false,
-          "tests": false,
-          "workflows": false
+          "tests": true,
+          "workflows": true
         },
         "source": "https://api.github.com/repos/Armanasq/oxford-spires-cc01-ground-truth/git/trees/main?recursive=1",
         "status": "complete"
@@ -157,7 +157,7 @@
       "label": "Oxford Spires trajectory recovery",
       "language": "Python",
       "name": "oxford-spires-cc01-ground-truth",
-      "pushed_at": "2026-12-03T19:53:14Z",
+      "pushed_at": "2026-12-05T17:46:36Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
     },
@@ -166,7 +166,7 @@
       "description": "Map-registration precision and metric-resolution limits using held-out scan points and split-scan registration.",
       "file_signals": {
         "checks": {
-          "citation": false,
+          "citation": true,
           "license": false,
           "readme": true,
           "setup": false,
@@ -179,7 +179,7 @@
       "label": "LiDAR ground-truth audit",
       "language": "Python",
       "name": "lidar-ground-truth-audit",
-      "pushed_at": "2026-11-28T06:18:11Z",
+      "pushed_at": "2026-12-05T18:15:39Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/lidar-ground-truth-audit"
     },
@@ -201,7 +201,7 @@
       "label": "6DoF inertial attitude estimation",
       "language": "Python",
       "name": "End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU",
-      "pushed_at": "2024-05-12T14:35:58Z",
+      "pushed_at": "2026-12-05T17:48:43Z",
       "stars": 65,
       "url": "https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU"
     },
@@ -223,12 +223,12 @@
       "label": "DRS-VPT self-assessment",
       "language": "Python",
       "name": "drs-vpt-self-assessment",
-      "pushed_at": "2026-11-27T20:09:51Z",
+      "pushed_at": "2026-12-05T18:04:47Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-05T15:37:58+00:00",
+  "generated_at_utc": "2026-12-06T14:31:34+00:00",
   "language_repository_counts": {
     "HTML": 3,
     "Jupyter Notebook": 4,
@@ -246,39 +246,39 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-05T15:37:42Z",
+      "date": "2026-12-06T13:28:10Z",
       "name": "Armanasq",
       "url": "https://github.com/Armanasq/Armanasq"
     },
     {
-      "date": "2026-12-03T20:44:30Z",
+      "date": "2026-12-05T19:03:14Z",
+      "name": "OpenSLAM",
+      "url": "https://github.com/Armanasq/OpenSLAM"
+    },
+    {
+      "date": "2026-12-05T19:02:37Z",
+      "name": "qnav",
+      "url": "https://github.com/Armanasq/qnav"
+    },
+    {
+      "date": "2026-12-05T18:39:06Z",
+      "name": "Armanasq.github.io",
+      "url": "https://github.com/Armanasq/Armanasq.github.io"
+    },
+    {
+      "date": "2026-12-05T18:15:39Z",
+      "name": "lidar-ground-truth-audit",
+      "url": "https://github.com/Armanasq/lidar-ground-truth-audit"
+    },
+    {
+      "date": "2026-12-05T18:08:25Z",
       "name": "go2-nav-sim",
       "url": "https://github.com/Armanasq/go2-nav-sim"
     },
     {
-      "date": "2026-12-03T19:54:05Z",
-      "name": "robot-state-estimation-studies",
-      "url": "https://github.com/Armanasq/robot-state-estimation-studies"
-    },
-    {
-      "date": "2026-12-03T19:53:14Z",
-      "name": "oxford-spires-cc01-ground-truth",
-      "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
-    },
-    {
-      "date": "2026-12-03T19:52:56Z",
-      "name": "vio-health-monitor-ros2",
-      "url": "https://github.com/Armanasq/vio-health-monitor-ros2"
-    },
-    {
-      "date": "2026-12-03T19:52:53Z",
-      "name": "scene-graph-self-assessment",
-      "url": "https://github.com/Armanasq/scene-graph-self-assessment"
-    },
-    {
-      "date": "2026-12-03T14:47:46Z",
-      "name": "C-Bot",
-      "url": "https://github.com/Armanasq/C-Bot"
+      "date": "2026-12-05T18:04:47Z",
+      "name": "drs-vpt-self-assessment",
+      "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
   "schema_version": 1,
@@ -301,7 +301,7 @@
     "original_public_repositories": 23,
     "public_followers": 42,
     "public_repositories": 24,
-    "sampled_public_events": 57,
+    "sampled_public_events": 100,
     "stars_on_original_public_repositories": 123
   }
 }

@@ -112,11 +112,11 @@ EuRoC and OpenVINS. Compare covariance, feature count, inertial tilt and spectra
 
 <!-- activity:start -->
 <table><tr><th>Date (UTC)</th><th>Public activity</th><th>Repository</th></tr>
-<tr><td>2026-12-05</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
-<tr><td>2026-12-05</td><td>Reviewed pull request</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
-<tr><td>2026-12-05</td><td>Pull request: opened</td><td><a href="https://github.com/Armanasq/Armanasq">Armanasq</a></td></tr>
-<tr><td>2026-12-03</td><td>Created branch or tag</td><td><a href="https://github.com/Armanasq/go2-nav-sim">go2-nav-sim</a></td></tr>
-<tr><td>2026-12-03</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/C-Bot">C-Bot</a></td></tr>
+<tr><td>2026-12-05</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
+<tr><td>2026-12-05</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/Armanasq.github.io">Armanasq.github.io</a></td></tr>
+<tr><td>2026-12-05</td><td>Delete</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
+<tr><td>2026-12-05</td><td>Delete</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
+<tr><td>2026-12-05</td><td>Created branch or tag</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
 </table>
 <!-- activity:end -->
 
