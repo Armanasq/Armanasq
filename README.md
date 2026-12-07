@@ -112,11 +112,11 @@ EuRoC and OpenVINS. Compare covariance, feature count, inertial tilt and spectra
 
 <!-- activity:start -->
 <table><tr><th>Date (UTC)</th><th>Public activity</th><th>Repository</th></tr>
+<tr><td>2026-12-05</td><td>Created branch or tag</td><td><a href="https://github.com/Armanasq/OpenSLAM">OpenSLAM</a></td></tr>
+<tr><td>2026-12-05</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
 <tr><td>2026-12-05</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
 <tr><td>2026-12-05</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/Armanasq.github.io">Armanasq.github.io</a></td></tr>
 <tr><td>2026-12-05</td><td>Delete</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
-<tr><td>2026-12-05</td><td>Delete</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
-<tr><td>2026-12-05</td><td>Created branch or tag</td><td><a href="https://github.com/Armanasq/qnav">qnav</a></td></tr>
 </table>
 <!-- activity:end -->
 
