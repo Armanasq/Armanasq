@@ -1,52 +1,52 @@
 {
   "events": [
     {
-      "action": "Created branch or tag",
-      "date": "2026-12-05T19:03:15Z",
+      "action": "Pull request: merged",
+      "date": "2026-12-05T16:39:23Z",
       "repository": "Armanasq/OpenSLAM",
       "url": "https://github.com/Armanasq/OpenSLAM"
     },
     {
-      "action": "Pushed code",
-      "date": "2026-12-05T19:02:38Z",
+      "action": "Pull request: merged",
+      "date": "2026-12-05T16:36:59Z",
+      "repository": "Armanasq/go2-nav-sim",
+      "url": "https://github.com/Armanasq/go2-nav-sim"
+    },
+    {
+      "action": "Pull request: opened",
+      "date": "2026-12-05T16:28:42Z",
+      "repository": "Armanasq/lidar-ground-truth-audit",
+      "url": "https://github.com/Armanasq/lidar-ground-truth-audit"
+    },
+    {
+      "action": "Pull request: merged",
+      "date": "2026-12-05T16:26:42Z",
+      "repository": "Armanasq/oxford-spires-cc01-ground-truth",
+      "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
+    },
+    {
+      "action": "Pull request: merged",
+      "date": "2026-12-05T16:26:37Z",
+      "repository": "Armanasq/vio-health-monitor-ros2",
+      "url": "https://github.com/Armanasq/vio-health-monitor-ros2"
+    },
+    {
+      "action": "Pull request: merged",
+      "date": "2026-12-05T16:23:25Z",
       "repository": "Armanasq/qnav",
       "url": "https://github.com/Armanasq/qnav"
     },
     {
-      "action": "Pushed code",
-      "date": "2026-12-05T18:50:59Z",
-      "repository": "Armanasq/qnav",
-      "url": "https://github.com/Armanasq/qnav"
+      "action": "Pull request: opened",
+      "date": "2026-12-05T16:12:22Z",
+      "repository": "Armanasq/oxford-spires-cc01-ground-truth",
+      "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
     },
     {
-      "action": "Pushed code",
-      "date": "2026-12-05T18:39:07Z",
+      "action": "Pull request: opened",
+      "date": "2026-12-05T16:12:17Z",
       "repository": "Armanasq/Armanasq.github.io",
       "url": "https://github.com/Armanasq/Armanasq.github.io"
-    },
-    {
-      "action": "Delete",
-      "date": "2026-12-05T18:31:49Z",
-      "repository": "Armanasq/qnav",
-      "url": "https://github.com/Armanasq/qnav"
-    },
-    {
-      "action": "Created branch or tag",
-      "date": "2026-12-05T18:31:48Z",
-      "repository": "Armanasq/qnav",
-      "url": "https://github.com/Armanasq/qnav"
-    },
-    {
-      "action": "Delete",
-      "date": "2026-12-05T18:31:23Z",
-      "repository": "Armanasq/qnav",
-      "url": "https://github.com/Armanasq/qnav"
-    },
-    {
-      "action": "Created branch or tag",
-      "date": "2026-12-05T18:30:47Z",
-      "repository": "Armanasq/qnav",
-      "url": "https://github.com/Armanasq/qnav"
     }
   ],
   "events_status": "available",
@@ -228,7 +228,7 @@
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-10T21:00:01+00:00",
+  "generated_at_utc": "2026-12-11T22:07:18+00:00",
   "language_repository_counts": {
     "HTML": 3,
     "Jupyter Notebook": 4,
@@ -246,7 +246,7 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-10T19:40:37Z",
+      "date": "2026-12-11T20:50:43Z",
       "name": "Armanasq",
       "url": "https://github.com/Armanasq/Armanasq"
     },
@@ -301,7 +301,7 @@
     "original_public_repositories": 23,
     "public_followers": 42,
     "public_repositories": 24,
-    "sampled_public_events": 100,
+    "sampled_public_events": 22,
     "stars_on_original_public_repositories": 123
   }
 }
