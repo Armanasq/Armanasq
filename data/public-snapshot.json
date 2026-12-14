@@ -228,12 +228,12 @@
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-13T20:04:02+00:00",
+  "generated_at_utc": "2026-12-14T22:56:19+00:00",
   "language_repository_counts": {
     "HTML": 3,
     "Jupyter Notebook": 4,
     "MATLAB": 1,
-    "Python": 12,
+    "Python": 13,
     "TeX": 2
   },
   "limitations": [
@@ -246,7 +246,12 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-13T19:03:53Z",
+      "date": "2026-12-14T22:28:00Z",
+      "name": "map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "date": "2026-12-14T20:51:08Z",
       "name": "Armanasq",
       "url": "https://github.com/Armanasq/Armanasq"
     },
@@ -274,11 +279,6 @@
       "date": "2026-12-05T18:08:25Z",
       "name": "go2-nav-sim",
       "url": "https://github.com/Armanasq/go2-nav-sim"
-    },
-    {
-      "date": "2026-12-05T18:04:47Z",
-      "name": "drs-vpt-self-assessment",
-      "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
   "schema_version": 1,
@@ -298,10 +298,10 @@
   ],
   "statistics": {
     "forks": 1,
-    "original_public_repositories": 23,
+    "original_public_repositories": 24,
     "public_followers": 42,
-    "public_repositories": 24,
+    "public_repositories": 25,
     "sampled_public_events": 22,
-    "stars_on_original_public_repositories": 123
+    "stars_on_original_public_repositories": 122
   }
 }
