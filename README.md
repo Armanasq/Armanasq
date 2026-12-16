@@ -112,11 +112,11 @@ EuRoC and OpenVINS. Compare covariance, feature count, inertial tilt and spectra
 
 <!-- activity:start -->
 <table><tr><th>Date (UTC)</th><th>Public activity</th><th>Repository</th></tr>
-<tr><td>2026-12-05</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/OpenSLAM">OpenSLAM</a></td></tr>
-<tr><td>2026-12-05</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/go2-nav-sim">go2-nav-sim</a></td></tr>
-<tr><td>2026-12-05</td><td>Pull request: opened</td><td><a href="https://github.com/Armanasq/lidar-ground-truth-audit">lidar-ground-truth-audit</a></td></tr>
-<tr><td>2026-12-05</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/oxford-spires-cc01-ground-truth">oxford-spires-cc01-ground-truth</a></td></tr>
-<tr><td>2026-12-05</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/vio-health-monitor-ros2">vio-health-monitor-ros2</a></td></tr>
+<tr><td>2026-12-16</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/go2-offpolicy">go2-offpolicy</a></td></tr>
+<tr><td>2026-12-16</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/go2-offpolicy">go2-offpolicy</a></td></tr>
+<tr><td>2026-12-16</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/go2-estimator-policy">go2-estimator-policy</a></td></tr>
+<tr><td>2026-12-15</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/go2-offpolicy">go2-offpolicy</a></td></tr>
+<tr><td>2026-12-15</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/go2-offpolicy">go2-offpolicy</a></td></tr>
 </table>
 <!-- activity:end -->
 

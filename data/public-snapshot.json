@@ -1,52 +1,52 @@
 {
   "events": [
     {
-      "action": "Pull request: merged",
-      "date": "2026-12-05T16:39:23Z",
-      "repository": "Armanasq/OpenSLAM",
-      "url": "https://github.com/Armanasq/OpenSLAM"
+      "action": "Pushed code",
+      "date": "2026-12-16T00:09:36Z",
+      "repository": "Armanasq/go2-offpolicy",
+      "url": "https://github.com/Armanasq/go2-offpolicy"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-16T00:04:46Z",
+      "repository": "Armanasq/go2-offpolicy",
+      "url": "https://github.com/Armanasq/go2-offpolicy"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-16T00:00:52Z",
+      "repository": "Armanasq/go2-estimator-policy",
+      "url": "https://github.com/Armanasq/go2-estimator-policy"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-15T23:35:04Z",
+      "repository": "Armanasq/go2-offpolicy",
+      "url": "https://github.com/Armanasq/go2-offpolicy"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-15T22:40:29Z",
+      "repository": "Armanasq/go2-offpolicy",
+      "url": "https://github.com/Armanasq/go2-offpolicy"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-15T21:50:24Z",
+      "repository": "Armanasq/go2-offpolicy",
+      "url": "https://github.com/Armanasq/go2-offpolicy"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-15T21:47:57Z",
+      "repository": "Armanasq/go2-offpolicy",
+      "url": "https://github.com/Armanasq/go2-offpolicy"
     },
     {
       "action": "Pull request: merged",
-      "date": "2026-12-05T16:36:59Z",
-      "repository": "Armanasq/go2-nav-sim",
-      "url": "https://github.com/Armanasq/go2-nav-sim"
-    },
-    {
-      "action": "Pull request: opened",
-      "date": "2026-12-05T16:28:42Z",
-      "repository": "Armanasq/lidar-ground-truth-audit",
-      "url": "https://github.com/Armanasq/lidar-ground-truth-audit"
-    },
-    {
-      "action": "Pull request: merged",
-      "date": "2026-12-05T16:26:42Z",
-      "repository": "Armanasq/oxford-spires-cc01-ground-truth",
-      "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
-    },
-    {
-      "action": "Pull request: merged",
-      "date": "2026-12-05T16:26:37Z",
-      "repository": "Armanasq/vio-health-monitor-ros2",
-      "url": "https://github.com/Armanasq/vio-health-monitor-ros2"
-    },
-    {
-      "action": "Pull request: merged",
-      "date": "2026-12-05T16:23:25Z",
+      "date": "2026-12-15T20:33:46Z",
       "repository": "Armanasq/qnav",
       "url": "https://github.com/Armanasq/qnav"
-    },
-    {
-      "action": "Pull request: opened",
-      "date": "2026-12-05T16:12:22Z",
-      "repository": "Armanasq/oxford-spires-cc01-ground-truth",
-      "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
-    },
-    {
-      "action": "Pull request: opened",
-      "date": "2026-12-05T16:12:17Z",
-      "repository": "Armanasq/Armanasq.github.io",
-      "url": "https://github.com/Armanasq/Armanasq.github.io"
     }
   ],
   "events_status": "available",
@@ -69,7 +69,7 @@
       "label": "qnav",
       "language": "TeX",
       "name": "qnav",
-      "pushed_at": "2026-12-05T19:02:37Z",
+      "pushed_at": "2026-12-15T20:33:45Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/qnav"
     },
@@ -79,7 +79,7 @@
       "file_signals": {
         "checks": {
           "citation": true,
-          "license": false,
+          "license": true,
           "readme": true,
           "setup": false,
           "tests": false,
@@ -91,7 +91,7 @@
       "label": "Go2 navigation simulation",
       "language": "Python",
       "name": "go2-nav-sim",
-      "pushed_at": "2026-12-05T18:08:25Z",
+      "pushed_at": "2026-12-15T21:29:36Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/go2-nav-sim"
     },
@@ -113,7 +113,7 @@
       "label": "Robot state-estimation studies",
       "language": "Python",
       "name": "robot-state-estimation-studies",
-      "pushed_at": "2026-12-05T17:46:30Z",
+      "pushed_at": "2026-12-15T21:04:07Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/robot-state-estimation-studies"
     },
@@ -135,7 +135,7 @@
       "label": "VIO health monitoring",
       "language": "Python",
       "name": "vio-health-monitor-ros2",
-      "pushed_at": "2026-12-05T17:46:33Z",
+      "pushed_at": "2026-12-15T20:21:29Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/vio-health-monitor-ros2"
     },
@@ -167,7 +167,7 @@
       "file_signals": {
         "checks": {
           "citation": true,
-          "license": false,
+          "license": true,
           "readme": true,
           "setup": false,
           "tests": false,
@@ -179,7 +179,7 @@
       "label": "LiDAR ground-truth audit",
       "language": "Python",
       "name": "lidar-ground-truth-audit",
-      "pushed_at": "2026-12-05T18:15:39Z",
+      "pushed_at": "2026-12-15T20:45:08Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/lidar-ground-truth-audit"
     },
@@ -210,8 +210,8 @@
       "description": "Archived pre-registered study of camera-to-LiDAR localisation confidence and covariance calibration on KITTI raw.",
       "file_signals": {
         "checks": {
-          "citation": false,
-          "license": false,
+          "citation": true,
+          "license": true,
           "readme": true,
           "setup": false,
           "tests": false,
@@ -223,17 +223,18 @@
       "label": "DRS-VPT self-assessment",
       "language": "Python",
       "name": "drs-vpt-self-assessment",
-      "pushed_at": "2026-12-05T18:04:47Z",
+      "pushed_at": "2026-12-15T20:58:13Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-14T22:56:19+00:00",
+  "generated_at_utc": "2026-12-16T01:22:17+00:00",
   "language_repository_counts": {
+    "C++": 1,
     "HTML": 3,
     "Jupyter Notebook": 4,
     "MATLAB": 1,
-    "Python": 13,
+    "Python": 18,
     "TeX": 2
   },
   "limitations": [
@@ -246,39 +247,39 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-14T22:28:00Z",
-      "name": "map-reconstruction",
-      "url": "https://github.com/Armanasq/map-reconstruction"
+      "date": "2026-12-16T00:55:19Z",
+      "name": "go2-offpolicy",
+      "url": "https://github.com/Armanasq/go2-offpolicy"
     },
     {
-      "date": "2026-12-14T20:51:08Z",
+      "date": "2026-12-16T00:21:05Z",
       "name": "Armanasq",
       "url": "https://github.com/Armanasq/Armanasq"
     },
     {
-      "date": "2026-12-05T19:03:14Z",
-      "name": "OpenSLAM",
-      "url": "https://github.com/Armanasq/OpenSLAM"
+      "date": "2026-12-16T00:00:51Z",
+      "name": "go2-estimator-policy",
+      "url": "https://github.com/Armanasq/go2-estimator-policy"
     },
     {
-      "date": "2026-12-05T19:02:37Z",
-      "name": "qnav",
-      "url": "https://github.com/Armanasq/qnav"
+      "date": "2026-12-15T21:39:14Z",
+      "name": "map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
     },
     {
-      "date": "2026-12-05T18:39:06Z",
-      "name": "Armanasq.github.io",
-      "url": "https://github.com/Armanasq/Armanasq.github.io"
-    },
-    {
-      "date": "2026-12-05T18:15:39Z",
-      "name": "lidar-ground-truth-audit",
-      "url": "https://github.com/Armanasq/lidar-ground-truth-audit"
-    },
-    {
-      "date": "2026-12-05T18:08:25Z",
+      "date": "2026-12-15T21:29:36Z",
       "name": "go2-nav-sim",
       "url": "https://github.com/Armanasq/go2-nav-sim"
+    },
+    {
+      "date": "2026-12-15T21:13:36Z",
+      "name": "go2-rl-locomotion",
+      "url": "https://github.com/Armanasq/go2-rl-locomotion"
+    },
+    {
+      "date": "2026-12-15T21:04:07Z",
+      "name": "robot-state-estimation-studies",
+      "url": "https://github.com/Armanasq/robot-state-estimation-studies"
     }
   ],
   "schema_version": 1,
@@ -298,10 +299,10 @@
   ],
   "statistics": {
     "forks": 1,
-    "original_public_repositories": 24,
+    "original_public_repositories": 30,
     "public_followers": 42,
-    "public_repositories": 25,
-    "sampled_public_events": 22,
+    "public_repositories": 31,
+    "sampled_public_events": 35,
     "stars_on_original_public_repositories": 122
   }
 }
