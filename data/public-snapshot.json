@@ -228,7 +228,7 @@
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-16T01:22:17+00:00",
+  "generated_at_utc": "2026-12-16T16:06:37+00:00",
   "language_repository_counts": {
     "C++": 1,
     "HTML": 3,
@@ -247,39 +247,39 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-16T00:55:19Z",
-      "name": "go2-offpolicy",
-      "url": "https://github.com/Armanasq/go2-offpolicy"
+      "date": "2026-12-16T16:06:02Z",
+      "name": "go2-rl-locomotion",
+      "url": "https://github.com/Armanasq/go2-rl-locomotion"
     },
     {
-      "date": "2026-12-16T00:21:05Z",
+      "date": "2026-12-16T15:23:08Z",
       "name": "Armanasq",
       "url": "https://github.com/Armanasq/Armanasq"
     },
     {
-      "date": "2026-12-16T00:00:51Z",
-      "name": "go2-estimator-policy",
-      "url": "https://github.com/Armanasq/go2-estimator-policy"
-    },
-    {
-      "date": "2026-12-15T21:39:14Z",
+      "date": "2026-12-16T14:25:51Z",
       "name": "map-reconstruction",
       "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "date": "2026-12-16T14:11:30Z",
+      "name": "C-Bot",
+      "url": "https://github.com/Armanasq/C-Bot"
+    },
+    {
+      "date": "2026-12-16T05:07:29Z",
+      "name": "go2-offpolicy",
+      "url": "https://github.com/Armanasq/go2-offpolicy"
+    },
+    {
+      "date": "2026-12-16T05:06:18Z",
+      "name": "go2-estimator-policy",
+      "url": "https://github.com/Armanasq/go2-estimator-policy"
     },
     {
       "date": "2026-12-15T21:29:36Z",
       "name": "go2-nav-sim",
       "url": "https://github.com/Armanasq/go2-nav-sim"
-    },
-    {
-      "date": "2026-12-15T21:13:36Z",
-      "name": "go2-rl-locomotion",
-      "url": "https://github.com/Armanasq/go2-rl-locomotion"
-    },
-    {
-      "date": "2026-12-15T21:04:07Z",
-      "name": "robot-state-estimation-studies",
-      "url": "https://github.com/Armanasq/robot-state-estimation-studies"
     }
   ],
   "schema_version": 1,
@@ -302,7 +302,7 @@
     "original_public_repositories": 30,
     "public_followers": 42,
     "public_repositories": 31,
-    "sampled_public_events": 35,
-    "stars_on_original_public_repositories": 122
+    "sampled_public_events": 41,
+    "stars_on_original_public_repositories": 124
   }
 }
