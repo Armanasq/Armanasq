@@ -2,51 +2,51 @@
   "events": [
     {
       "action": "Pushed code",
-      "date": "2026-12-16T00:09:36Z",
-      "repository": "Armanasq/go2-offpolicy",
-      "url": "https://github.com/Armanasq/go2-offpolicy"
+      "date": "2026-12-17T07:01:41Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-16T00:04:46Z",
-      "repository": "Armanasq/go2-offpolicy",
-      "url": "https://github.com/Armanasq/go2-offpolicy"
+      "date": "2026-12-17T06:41:36Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-16T00:00:52Z",
-      "repository": "Armanasq/go2-estimator-policy",
-      "url": "https://github.com/Armanasq/go2-estimator-policy"
+      "date": "2026-12-17T05:31:33Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-15T23:35:04Z",
-      "repository": "Armanasq/go2-offpolicy",
-      "url": "https://github.com/Armanasq/go2-offpolicy"
+      "date": "2026-12-17T03:11:49Z",
+      "repository": "Armanasq/map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-15T22:40:29Z",
-      "repository": "Armanasq/go2-offpolicy",
-      "url": "https://github.com/Armanasq/go2-offpolicy"
+      "date": "2026-12-16T23:02:47Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-15T21:50:24Z",
-      "repository": "Armanasq/go2-offpolicy",
-      "url": "https://github.com/Armanasq/go2-offpolicy"
+      "date": "2026-12-16T23:00:38Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-15T21:47:57Z",
-      "repository": "Armanasq/go2-offpolicy",
-      "url": "https://github.com/Armanasq/go2-offpolicy"
+      "date": "2026-12-16T22:37:47Z",
+      "repository": "Armanasq/map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
     },
     {
-      "action": "Pull request: merged",
-      "date": "2026-12-15T20:33:46Z",
-      "repository": "Armanasq/qnav",
-      "url": "https://github.com/Armanasq/qnav"
+      "action": "Pushed code",
+      "date": "2026-12-16T21:39:47Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     }
   ],
   "events_status": "available",
@@ -157,7 +157,7 @@
       "label": "Oxford Spires trajectory recovery",
       "language": "Python",
       "name": "oxford-spires-cc01-ground-truth",
-      "pushed_at": "2026-12-05T17:46:36Z",
+      "pushed_at": "2026-12-16T19:21:21Z",
       "stars": 0,
       "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
     },
@@ -228,13 +228,13 @@
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-16T16:06:37+00:00",
+  "generated_at_utc": "2026-12-17T11:47:03+00:00",
   "language_repository_counts": {
     "C++": 1,
     "HTML": 3,
     "Jupyter Notebook": 4,
     "MATLAB": 1,
-    "Python": 18,
+    "Python": 19,
     "TeX": 2
   },
   "limitations": [
@@ -247,19 +247,29 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-16T16:06:02Z",
-      "name": "go2-rl-locomotion",
-      "url": "https://github.com/Armanasq/go2-rl-locomotion"
-    },
-    {
-      "date": "2026-12-16T15:23:08Z",
+      "date": "2026-12-17T10:57:25Z",
       "name": "Armanasq",
       "url": "https://github.com/Armanasq/Armanasq"
     },
     {
-      "date": "2026-12-16T14:25:51Z",
+      "date": "2026-12-17T09:32:24Z",
+      "name": "slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
+    },
+    {
+      "date": "2026-12-17T03:11:48Z",
       "name": "map-reconstruction",
       "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "date": "2026-12-16T20:56:18Z",
+      "name": "go2-rl-locomotion",
+      "url": "https://github.com/Armanasq/go2-rl-locomotion"
+    },
+    {
+      "date": "2026-12-16T19:21:21Z",
+      "name": "oxford-spires-cc01-ground-truth",
+      "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
     },
     {
       "date": "2026-12-16T14:11:30Z",
@@ -270,16 +280,6 @@
       "date": "2026-12-16T05:07:29Z",
       "name": "go2-offpolicy",
       "url": "https://github.com/Armanasq/go2-offpolicy"
-    },
-    {
-      "date": "2026-12-16T05:06:18Z",
-      "name": "go2-estimator-policy",
-      "url": "https://github.com/Armanasq/go2-estimator-policy"
-    },
-    {
-      "date": "2026-12-15T21:29:36Z",
-      "name": "go2-nav-sim",
-      "url": "https://github.com/Armanasq/go2-nav-sim"
     }
   ],
   "schema_version": 1,
@@ -299,10 +299,10 @@
   ],
   "statistics": {
     "forks": 1,
-    "original_public_repositories": 30,
+    "original_public_repositories": 31,
     "public_followers": 42,
-    "public_repositories": 31,
-    "sampled_public_events": 41,
+    "public_repositories": 32,
+    "sampled_public_events": 65,
     "stars_on_original_public_repositories": 124
   }
 }
