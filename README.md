@@ -115,8 +115,8 @@ EuRoC and OpenVINS. Compare covariance, feature count, inertial tilt and spectra
 <tr><td>2026-12-17</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/slam-from-the-ground-up">slam-from-the-ground-up</a></td></tr>
 <tr><td>2026-12-17</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/slam-from-the-ground-up">slam-from-the-ground-up</a></td></tr>
 <tr><td>2026-12-17</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/slam-from-the-ground-up">slam-from-the-ground-up</a></td></tr>
-<tr><td>2026-12-17</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/map-reconstruction">map-reconstruction</a></td></tr>
-<tr><td>2026-12-16</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/slam-from-the-ground-up">slam-from-the-ground-up</a></td></tr>
+<tr><td>2026-12-17</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/slam-from-the-ground-up">slam-from-the-ground-up</a></td></tr>
+<tr><td>2026-12-17</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/slam-from-the-ground-up">slam-from-the-ground-up</a></td></tr>
 </table>
 <!-- activity:end -->
 
