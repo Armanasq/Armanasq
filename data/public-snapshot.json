@@ -1,50 +1,50 @@
 {
   "events": [
     {
+      "action": "Published repository",
+      "date": "2026-12-19T07:25:11Z",
+      "repository": "Armanasq/coursebook",
+      "url": "https://github.com/Armanasq/coursebook"
+    },
+    {
       "action": "Pushed code",
-      "date": "2026-12-17T21:22:54Z",
+      "date": "2026-12-17T22:58:59Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-17T21:02:45Z",
+      "date": "2026-12-17T22:49:29Z",
+      "repository": "Armanasq/map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-17T22:39:58Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-17T20:51:08Z",
+      "date": "2026-12-17T22:39:07Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-17T20:47:32Z",
+      "date": "2026-12-17T22:10:08Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-17T08:53:56Z",
+      "date": "2026-12-17T21:55:41Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-17T07:22:30Z",
-      "repository": "Armanasq/slam-from-the-ground-up",
-      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-17T07:22:09Z",
-      "repository": "Armanasq/slam-from-the-ground-up",
-      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-17T07:01:41Z",
+      "date": "2026-12-17T21:31:40Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     }
@@ -228,9 +228,10 @@
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-18T11:28:04+00:00",
+  "generated_at_utc": "2026-12-19T10:52:34+00:00",
   "language_repository_counts": {
     "C++": 1,
+    "CSS": 1,
     "HTML": 3,
     "Jupyter Notebook": 4,
     "MATLAB": 1,
@@ -247,17 +248,22 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-18T10:32:00Z",
-      "name": "Armanasq",
-      "url": "https://github.com/Armanasq/Armanasq"
-    },
-    {
-      "date": "2026-12-17T22:58:58Z",
+      "date": "2026-12-19T10:39:11Z",
       "name": "slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
-      "date": "2026-12-17T22:49:28Z",
+      "date": "2026-12-19T10:26:39Z",
+      "name": "coursebook",
+      "url": "https://github.com/Armanasq/coursebook"
+    },
+    {
+      "date": "2026-12-19T10:01:16Z",
+      "name": "Armanasq",
+      "url": "https://github.com/Armanasq/Armanasq"
+    },
+    {
+      "date": "2026-12-19T08:25:45Z",
       "name": "map-reconstruction",
       "url": "https://github.com/Armanasq/map-reconstruction"
     },
@@ -275,11 +281,6 @@
       "date": "2026-12-16T14:11:30Z",
       "name": "C-Bot",
       "url": "https://github.com/Armanasq/C-Bot"
-    },
-    {
-      "date": "2026-12-16T05:07:29Z",
-      "name": "go2-offpolicy",
-      "url": "https://github.com/Armanasq/go2-offpolicy"
     }
   ],
   "schema_version": 1,
@@ -299,10 +300,10 @@
   ],
   "statistics": {
     "forks": 1,
-    "original_public_repositories": 31,
+    "original_public_repositories": 32,
     "public_followers": 42,
-    "public_repositories": 32,
-    "sampled_public_events": 85,
+    "public_repositories": 33,
+    "sampled_public_events": 99,
     "stars_on_original_public_repositories": 124
   }
 }
