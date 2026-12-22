@@ -2,6 +2,12 @@
   "events": [
     {
       "action": "Pushed code",
+      "date": "2026-12-21T14:49:15Z",
+      "repository": "Armanasq/map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "action": "Pushed code",
       "date": "2026-12-21T10:13:22Z",
       "repository": "Armanasq/map-reconstruction",
       "url": "https://github.com/Armanasq/map-reconstruction"
@@ -14,37 +20,31 @@
     },
     {
       "action": "Pushed code",
+      "date": "2026-12-21T06:08:24Z",
+      "repository": "Armanasq/map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-20T15:26:31Z",
+      "repository": "Armanasq/map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-20T10:47:52Z",
+      "repository": "Armanasq/map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-20T10:46:08Z",
+      "repository": "Armanasq/map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "action": "Pushed code",
       "date": "2026-12-20T00:52:23Z",
-      "repository": "Armanasq/slam-from-the-ground-up",
-      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-20T00:50:39Z",
-      "repository": "Armanasq/slam-from-the-ground-up",
-      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-19T21:56:04Z",
-      "repository": "Armanasq/slam-from-the-ground-up",
-      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-19T21:41:13Z",
-      "repository": "Armanasq/slam-from-the-ground-up",
-      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
-    },
-    {
-      "action": "Issue: opened",
-      "date": "2026-12-19T21:36:57Z",
-      "repository": "Armanasq/coursebook",
-      "url": "https://github.com/Armanasq/coursebook"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-19T12:49:55Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     }
@@ -228,7 +228,7 @@
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-21T13:13:37+00:00",
+  "generated_at_utc": "2026-12-22T12:49:43+00:00",
   "language_repository_counts": {
     "C++": 1,
     "CSS": 1,
@@ -248,14 +248,14 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-21T13:05:17Z",
-      "name": "map-reconstruction",
-      "url": "https://github.com/Armanasq/map-reconstruction"
-    },
-    {
-      "date": "2026-12-21T11:48:10Z",
+      "date": "2026-12-22T11:34:46Z",
       "name": "Armanasq",
       "url": "https://github.com/Armanasq/Armanasq"
+    },
+    {
+      "date": "2026-12-22T09:58:00Z",
+      "name": "map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
     },
     {
       "date": "2026-12-20T01:22:48Z",
