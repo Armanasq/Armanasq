@@ -1,11 +1,6 @@
 {
   "days": [
     {
-      "count": 32,
-      "date": "2025-12-26",
-      "level": 1
-    },
-    {
       "count": 34,
       "date": "2025-12-27",
       "level": 1
@@ -1821,14 +1816,19 @@
       "level": 3
     },
     {
-      "count": 85,
+      "count": 136,
       "date": "2026-12-25",
+      "level": 2
+    },
+    {
+      "count": 95,
+      "date": "2026-12-26",
       "level": 1
     }
   ],
-  "generated_at_utc": "2026-12-25T12:23:49.261729+00:00",
+  "generated_at_utc": "2026-12-26T10:57:49.644805+00:00",
   "granularity": "daily-count",
   "source": "GitHub GraphQL contribution calendar",
   "status": "verified",
-  "total_reported": 7148
+  "total_reported": 7262
 }
