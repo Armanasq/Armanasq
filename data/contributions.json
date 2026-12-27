@@ -1,11 +1,6 @@
 {
   "days": [
     {
-      "count": 34,
-      "date": "2025-12-27",
-      "level": 1
-    },
-    {
       "count": 31,
       "date": "2025-12-28",
       "level": 1
@@ -1603,7 +1598,7 @@
     {
       "count": 367,
       "date": "2026-11-12",
-      "level": 4
+      "level": 3
     },
     {
       "count": 38,
@@ -1618,7 +1613,7 @@
     {
       "count": 137,
       "date": "2026-11-15",
-      "level": 2
+      "level": 1
     },
     {
       "count": 82,
@@ -1638,7 +1633,7 @@
     {
       "count": 383,
       "date": "2026-11-19",
-      "level": 4
+      "level": 3
     },
     {
       "count": 35,
@@ -1748,7 +1743,7 @@
     {
       "count": 406,
       "date": "2026-12-11",
-      "level": 4
+      "level": 3
     },
     {
       "count": 203,
@@ -1768,7 +1763,7 @@
     {
       "count": 144,
       "date": "2026-12-15",
-      "level": 2
+      "level": 1
     },
     {
       "count": 118,
@@ -1808,27 +1803,32 @@
     {
       "count": 253,
       "date": "2026-12-23",
-      "level": 3
-    },
-    {
-      "count": 252,
-      "date": "2026-12-24",
-      "level": 3
-    },
-    {
-      "count": 136,
-      "date": "2026-12-25",
       "level": 2
     },
     {
-      "count": 106,
+      "count": 594,
+      "date": "2026-12-24",
+      "level": 4
+    },
+    {
+      "count": 575,
+      "date": "2026-12-25",
+      "level": 4
+    },
+    {
+      "count": 154,
       "date": "2026-12-26",
+      "level": 2
+    },
+    {
+      "count": 102,
+      "date": "2026-12-27",
       "level": 1
     }
   ],
-  "generated_at_utc": "2026-12-26T11:47:16.267196+00:00",
+  "generated_at_utc": "2026-12-27T11:09:06.378579+00:00",
   "granularity": "daily-count",
   "source": "GitHub GraphQL contribution calendar",
   "status": "verified",
-  "total_reported": 7273
+  "total_reported": 8170
 }
