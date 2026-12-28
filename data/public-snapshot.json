@@ -1,50 +1,50 @@
 {
   "events": [
     {
-      "action": "Pushed code",
-      "date": "2026-12-26T13:38:30Z",
-      "repository": "Armanasq/map-reconstruction",
-      "url": "https://github.com/Armanasq/map-reconstruction"
+      "action": "Issue: opened",
+      "date": "2026-12-28T14:30:28Z",
+      "repository": "Armanasq/coursebook",
+      "url": "https://github.com/Armanasq/coursebook"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-26T12:06:18Z",
-      "repository": "Armanasq/map-reconstruction",
-      "url": "https://github.com/Armanasq/map-reconstruction"
+      "date": "2026-12-28T14:14:50Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
+    },
+    {
+      "action": "Issue: closed",
+      "date": "2026-12-28T14:13:27Z",
+      "repository": "Armanasq/coursebook",
+      "url": "https://github.com/Armanasq/coursebook"
+    },
+    {
+      "action": "Pull request: merged",
+      "date": "2026-12-28T14:13:26Z",
+      "repository": "Armanasq/coursebook",
+      "url": "https://github.com/Armanasq/coursebook"
+    },
+    {
+      "action": "Pull request: opened",
+      "date": "2026-12-28T14:11:33Z",
+      "repository": "Armanasq/coursebook",
+      "url": "https://github.com/Armanasq/coursebook"
+    },
+    {
+      "action": "Issue: opened",
+      "date": "2026-12-28T13:44:55Z",
+      "repository": "Armanasq/coursebook",
+      "url": "https://github.com/Armanasq/coursebook"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-26T08:25:03Z",
-      "repository": "Armanasq/map-reconstruction",
-      "url": "https://github.com/Armanasq/map-reconstruction"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-26T07:31:58Z",
-      "repository": "Armanasq/map-reconstruction",
-      "url": "https://github.com/Armanasq/map-reconstruction"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-26T06:53:11Z",
-      "repository": "Armanasq/map-reconstruction",
-      "url": "https://github.com/Armanasq/map-reconstruction"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-25T15:12:43Z",
+      "date": "2026-12-28T13:19:04Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-25T13:31:30Z",
-      "repository": "Armanasq/slam-from-the-ground-up",
-      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
-    },
-    {
-      "action": "Pushed code",
-      "date": "2026-12-25T13:00:01Z",
+      "date": "2026-12-28T12:22:40Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     }
@@ -228,14 +228,14 @@
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-27T11:54:12+00:00",
+  "generated_at_utc": "2026-12-28T14:33:35+00:00",
   "language_repository_counts": {
     "C++": 1,
     "CSS": 1,
     "HTML": 3,
     "Jupyter Notebook": 4,
     "MATLAB": 1,
-    "Python": 19,
+    "Python": 20,
     "TeX": 2
   },
   "limitations": [
@@ -248,24 +248,29 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-27T11:09:07Z",
-      "name": "Armanasq",
-      "url": "https://github.com/Armanasq/Armanasq"
-    },
-    {
-      "date": "2026-12-26T13:38:29Z",
-      "name": "map-reconstruction",
-      "url": "https://github.com/Armanasq/map-reconstruction"
-    },
-    {
-      "date": "2026-12-25T15:27:50Z",
+      "date": "2026-12-28T14:18:04Z",
       "name": "slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
-      "date": "2026-12-19T10:26:39Z",
+      "date": "2026-12-28T14:14:06Z",
       "name": "coursebook",
       "url": "https://github.com/Armanasq/coursebook"
+    },
+    {
+      "date": "2026-12-28T13:20:49Z",
+      "name": "map-reconstruction",
+      "url": "https://github.com/Armanasq/map-reconstruction"
+    },
+    {
+      "date": "2026-12-28T13:03:59Z",
+      "name": "Armanasq",
+      "url": "https://github.com/Armanasq/Armanasq"
+    },
+    {
+      "date": "2026-12-28T06:44:32Z",
+      "name": "v4-lighting",
+      "url": "https://github.com/Armanasq/v4-lighting"
     },
     {
       "date": "2026-12-16T20:56:18Z",
@@ -276,11 +281,6 @@
       "date": "2026-12-16T19:21:21Z",
       "name": "oxford-spires-cc01-ground-truth",
       "url": "https://github.com/Armanasq/oxford-spires-cc01-ground-truth"
-    },
-    {
-      "date": "2026-12-16T14:11:30Z",
-      "name": "C-Bot",
-      "url": "https://github.com/Armanasq/C-Bot"
     }
   ],
   "schema_version": 1,
@@ -300,10 +300,10 @@
   ],
   "statistics": {
     "forks": 1,
-    "original_public_repositories": 32,
+    "original_public_repositories": 33,
     "public_followers": 42,
-    "public_repositories": 33,
-    "sampled_public_events": 56,
+    "public_repositories": 34,
+    "sampled_public_events": 49,
     "stars_on_original_public_repositories": 126
   }
 }
