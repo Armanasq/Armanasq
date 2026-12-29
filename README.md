@@ -112,11 +112,11 @@ EuRoC and OpenVINS. Compare covariance, feature count, inertial tilt and spectra
 
 <!-- activity:start -->
 <table><tr><th>Date (UTC)</th><th>Public activity</th><th>Repository</th></tr>
-<tr><td>2026-12-28</td><td>Issue: opened</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
-<tr><td>2026-12-28</td><td>Pushed code</td><td><a href="https://github.com/Armanasq/slam-from-the-ground-up">slam-from-the-ground-up</a></td></tr>
-<tr><td>2026-12-28</td><td>Issue: closed</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
-<tr><td>2026-12-28</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
-<tr><td>2026-12-28</td><td>Pull request: opened</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
+<tr><td>2026-12-29</td><td>Pull request: opened</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
+<tr><td>2026-12-29</td><td>Issue: opened</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
+<tr><td>2026-12-29</td><td>Issue: closed</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
+<tr><td>2026-12-29</td><td>Pull request: merged</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
+<tr><td>2026-12-29</td><td>Pull request: opened</td><td><a href="https://github.com/Armanasq/coursebook">coursebook</a></td></tr>
 </table>
 <!-- activity:end -->
 
