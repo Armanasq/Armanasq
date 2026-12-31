@@ -1,6 +1,12 @@
 {
   "events": [
     {
+      "action": "Pushed code",
+      "date": "2026-12-30T12:45:09Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
+    },
+    {
       "action": "Release: published",
       "date": "2026-12-30T09:23:56Z",
       "repository": "Armanasq/rl-from-the-ground-up",
@@ -8,45 +14,39 @@
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-30T04:15:25Z",
+      "date": "2026-12-30T09:15:38Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-30T00:49:58Z",
+      "date": "2026-12-30T09:08:35Z",
       "repository": "Armanasq/slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-29T20:16:15Z",
-      "repository": "Armanasq/coursebook",
-      "url": "https://github.com/Armanasq/coursebook"
-    },
-    {
-      "action": "Issue: closed",
-      "date": "2026-12-29T20:16:15Z",
-      "repository": "Armanasq/coursebook",
-      "url": "https://github.com/Armanasq/coursebook"
-    },
-    {
-      "action": "Pull request: merged",
-      "date": "2026-12-29T20:16:13Z",
-      "repository": "Armanasq/coursebook",
-      "url": "https://github.com/Armanasq/coursebook"
+      "date": "2026-12-30T09:04:35Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-29T19:36:49Z",
-      "repository": "Armanasq/coursebook",
-      "url": "https://github.com/Armanasq/coursebook"
+      "date": "2026-12-30T08:39:06Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
       "action": "Pushed code",
-      "date": "2026-12-29T15:04:21Z",
-      "repository": "Armanasq/coursebook",
-      "url": "https://github.com/Armanasq/coursebook"
+      "date": "2026-12-30T07:17:11Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
+    },
+    {
+      "action": "Pushed code",
+      "date": "2026-12-30T07:03:18Z",
+      "repository": "Armanasq/slam-from-the-ground-up",
+      "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     }
   ],
   "events_status": "available",
@@ -228,7 +228,7 @@
       "url": "https://github.com/Armanasq/drs-vpt-self-assessment"
     }
   ],
-  "generated_at_utc": "2026-12-30T12:57:24+00:00",
+  "generated_at_utc": "2026-12-31T13:16:31+00:00",
   "language_repository_counts": {
     "C++": 1,
     "HTML": 4,
@@ -248,24 +248,24 @@
   "login": "Armanasq",
   "recent_public_repository_pushes": [
     {
-      "date": "2026-12-30T12:46:37Z",
+      "date": "2026-12-31T12:18:13Z",
+      "name": "Armanasq",
+      "url": "https://github.com/Armanasq/Armanasq"
+    },
+    {
+      "date": "2026-12-31T10:04:34Z",
       "name": "slam-from-the-ground-up",
       "url": "https://github.com/Armanasq/slam-from-the-ground-up"
     },
     {
-      "date": "2026-12-30T11:51:44Z",
-      "name": "Armanasq",
-      "url": "https://github.com/Armanasq/Armanasq"
+      "date": "2026-12-31T08:54:07Z",
+      "name": "v4-lighting",
+      "url": "https://github.com/Armanasq/v4-lighting"
     },
     {
       "date": "2026-12-30T09:23:56Z",
       "name": "rl-from-the-ground-up",
       "url": "https://github.com/Armanasq/rl-from-the-ground-up"
-    },
-    {
-      "date": "2026-12-29T21:45:56Z",
-      "name": "v4-lighting",
-      "url": "https://github.com/Armanasq/v4-lighting"
     },
     {
       "date": "2026-12-29T20:16:50Z",
